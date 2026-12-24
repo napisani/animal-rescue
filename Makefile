@@ -20,9 +20,9 @@ clean:
 install:
 	go install -ldflags "$(LDFLAGS)" .
 
-# anti-slop-go's go/analysis rules, all fourteen: the standalone binary
+# anti-slop-go's go/analysis rules: the standalone binary
 # reads no config file, so every rule runs.
-ANTISLOP_VERSION := v1.4.1
+ANTISLOP_VERSION := v1.5.0
 ANTISLOP := go run github.com/JacobJNilsson/anti-slop-go/cmd/antislop@$(ANTISLOP_VERSION)
 
 lint:
